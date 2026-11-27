@@ -1,0 +1,289 @@
+<!doctype html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="theme-color" content="#28685e" />
+    <title>Instituto Federal Goiás - Área do estudante</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <main class="app">
+      <section
+        class="screen dashboard-screen is-active"
+        id="dashboard"
+        aria-label="Início"
+      >
+        <div class="status-bar" aria-hidden="true">
+          <span>20:26</span>
+          <span class="status-icons">
+            <svg viewBox="0 0 42 22">
+              <path d="M3 19V15M12 19V11M21 19V7M30 19V3" />
+            </svg>
+            <svg viewBox="0 0 32 22">
+              <path
+                d="M2 7.5a21 21 0 0 1 28 0M6.5 12a14 14 0 0 1 19 0M11 16.5a7 7 0 0 1 10 0M15 20h2"
+              />
+            </svg>
+            <span class="battery">70</span>
+          </span>
+        </div>
+
+        <header class="brand-header">
+          <div class="ifg-logo" aria-label="Instituto Federal Goiás">
+            <span class="ifg-symbol" aria-hidden="true">
+              <i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i
+              ><i></i>
+            </span>
+            <span class="ifg-wordmark"
+              ><strong>INSTITUTO FEDERAL</strong><span>Goiás</span></span
+            >
+          </div>
+          <button
+            class="notification-button"
+            type="button"
+            aria-label="Notificações"
+          >
+            <svg viewBox="0 0 24 24" aria-hidden="true">
+              <path
+                d="M18 9a6 6 0 0 0-12 0c0 7-3 7-3 9h18c0-2-3-2-3-9M10 21h4"
+              />
+            </svg>
+          </button>
+        </header>
+
+        <section class="summary-card" aria-label="Resumo do estudante">
+          <div class="summary-item">
+            <span class="summary-label">Nome</span>
+            <span>Sarah Peixoto Montalvão</span>
+          </div>
+          <div class="summary-item">
+            <span class="summary-label"
+              >Matrícula <span class="copy-icon" aria-hidden="true"></span
+            ></span>
+            <span>2023201128005</span>
+          </div>
+          <div class="summary-item">
+            <span class="summary-label">Situação</span>
+            <span>Concluinte</span>
+          </div>
+          <div class="summary-item">
+            <span class="summary-label">Ingresso</span>
+            <span>2023/2</span>
+          </div>
+        </section>
+
+        <h1 class="greeting">Boa noite, Sarah!</h1>
+
+        <section class="shortcut-grid" aria-label="Acessos rápidos">
+          <div class="shortcut-tile">
+            <svg viewBox="0 0 48 48" aria-hidden="true">
+              <circle cx="24" cy="24" r="19" />
+              <path d="M24 12v13l9 6" />
+            </svg>
+            <span>Horários de Aula</span>
+          </div>
+          <div class="shortcut-tile">
+            <svg class="grid-icon" viewBox="0 0 48 48" aria-hidden="true">
+              <rect x="4" y="4" width="17" height="17" rx="4" />
+              <rect x="27" y="4" width="17" height="17" rx="4" />
+              <rect x="4" y="27" width="17" height="17" rx="4" />
+              <rect x="27" y="27" width="17" height="17" rx="4" />
+            </svg>
+            <span>Matriz Curricular</span>
+          </div>
+          <div class="shortcut-tile">
+            <svg class="filled-icon" viewBox="0 0 48 48" aria-hidden="true">
+              <path
+                d="m24 3 6.5 13.2L45 18.3 34.5 28.5 37 43 24 36.2 11 43l2.5-14.5L3 18.3l14.5-2.1z"
+              />
+            </svg>
+            <span>Boletim</span>
+          </div>
+          <div class="shortcut-tile">
+            <svg viewBox="0 0 48 48" aria-hidden="true">
+              <path
+                d="M9 10h30v30H9zM15 16h18M15 22h3m5 0h3m5 0h2M15 28h3m5 0h3m5 0h2M15 34h18M5 15v29h29"
+              />
+              <path d="m9 10 4-5 4 5 4-5 4 5 4-5 4 5 4-5 4 5" />
+            </svg>
+            <span>Histórico</span>
+          </div>
+        </section>
+
+        <div class="wide-tile">
+          <svg viewBox="0 0 48 48" aria-hidden="true">
+            <path d="M13 8h25v31H13zM8 13v31h25" />
+            <path
+              d="M18 16h15v13H18zM21 19h2v7h-2zm4 0h3a2 2 0 0 1 0 4h-3m0 0h3m2-4h3v7h-3"
+            />
+          </svg>
+          <span>Documentos</span>
+        </div>
+        <button class="wide-tile wallet-button" id="open-wallet" type="button">
+          <svg viewBox="0 0 48 48" aria-hidden="true">
+            <path
+              d="M17 7h14v8h7v27H10V15h7zM17 7v8m14-8v8M17 24h14M21 31a3 3 0 1 0 0 6h-6a4 4 0 0 1 8 0h-2m10-6h3m-3 5h3"
+            />
+          </svg>
+          <span>Carteira Estudantil</span>
+        </button>
+
+        <nav class="bottom-nav" aria-label="Navegação principal">
+          <div class="nav-item selected">
+            <svg viewBox="0 0 32 32" aria-hidden="true">
+              <path d="m2 12 14-8 14 8-14 8zm5 4v7l9 5 9-5v-7l-9 5z" />
+            </svg>
+            <span>Início</span>
+          </div>
+          <div class="nav-item">
+            <svg viewBox="0 0 32 32" aria-hidden="true">
+              <path
+                d="M3 12 16 4l13 8v3H3zm3 5h4v9H6zm8 0h4v9h-4zm8 0h4v9h-4zM3 28h26v3H3z"
+              />
+            </svg>
+            <span>Instituição</span>
+          </div>
+          <div class="nav-item">
+            <svg viewBox="0 0 32 32" aria-hidden="true">
+              <path
+                d="M16 4a12 12 0 1 0 11.6 15h-4.2A8 8 0 1 1 16 8v4l7-6-7-6zm11 15-5 5 5 5v-3a8 8 0 0 0 4-2v-4h-4z"
+              />
+            </svg>
+            <span>Campus</span>
+          </div>
+          <div class="nav-item">
+            <svg viewBox="0 0 32 32" aria-hidden="true">
+              <path
+                d="m13 2 6 0 1 4 4 2 4-2 3 5-3 3v5l3 3-3 5-4-2-4 2-1 4h-6l-1-4-4-2-4 2-3-5 3-3v-5l-3-3 3-5 4 2 4-2zm3 10a4 4 0 1 0 0 8 4 4 0 0 0 0-8"
+              />
+            </svg>
+            <span>Preferências</span>
+          </div>
+        </nav>
+      </section>
+
+      <section
+        class="screen wallet-screen"
+        id="wallet"
+        aria-label="Carteira estudantil"
+        hidden
+      >
+        <div class="status-bar" aria-hidden="true">
+          <span>20:26</span>
+          <span class="status-icons">
+            <svg viewBox="0 0 42 22">
+              <path d="M3 19V15M12 19V11M21 19V7M30 19V3" />
+            </svg>
+            <svg viewBox="0 0 32 22">
+              <path
+                d="M2 7.5a21 21 0 0 1 28 0M6.5 12a14 14 0 0 1 19 0M11 16.5a7 7 0 0 1 10 0M15 20h2"
+              />
+            </svg>
+            <span class="battery">70</span>
+          </span>
+        </div>
+
+        <header class="page-header">
+          <button
+            class="back-button"
+            id="back-home"
+            type="button"
+            aria-label="Voltar ao início"
+          >
+            <svg viewBox="0 0 32 32" aria-hidden="true">
+              <path d="M27 16H5m0 0 10-10M5 16l10 10" />
+            </svg>
+          </button>
+          <h1>Carteira Estudantil</h1>
+          <span class="header-spacer" aria-hidden="true"></span>
+        </header>
+
+        <div class="card-scene">
+          <div class="student-card" id="student-card">
+            <article
+              class="card-face card-front"
+              aria-label="Frente da carteira"
+            >
+              <img
+                class="student-photo"
+                src="assets/profile.png"
+                alt="Foto de Ronaldo Alves de Brito Pereira"
+              />
+              <p class="student-name">Ronaldo Alves de Brito Pereira</p>
+              <div class="front-detail course-detail">
+                <span>Curso</span>
+                <strong
+                  >Especialização em Inteligência Artificial Aplicada</strong
+                >
+              </div>
+              <div class="front-detail enrollment-detail">
+                <span>Matrícula</span>
+                <strong>2023201128005</strong>
+              </div>
+              <div class="card-divider"></div>
+              <div class="card-brand" aria-label="Instituto Federal Goiás">
+                <span class="ifg-symbol" aria-hidden="true">
+                  <i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i
+                  ><i></i>
+                </span>
+                <strong>INSTITUTO<br />FEDERAL</strong>
+                <span>Goiás</span>
+              </div>
+            </article>
+
+            <article class="card-face card-back" aria-label="Verso da carteira">
+              <div class="back-detail">
+                <span>Campus</span><strong>CÂMPUS GOIÂNIA</strong>
+              </div>
+              <div class="back-detail">
+                <span>Situação</span><strong>Concluinte</strong>
+              </div>
+              <div class="back-detail">
+                <span>Modalidade</span><strong>Especialização</strong>
+              </div>
+              <div class="back-detail">
+                <span>Data de nascimento</span><strong>02/08/2001</strong>
+              </div>
+              <div class="back-detail">
+                <span>Identidade</span><strong>065.185.531-46</strong>
+              </div>
+              <div class="card-brand" aria-label="Instituto Federal Goiás">
+                <span class="ifg-symbol" aria-hidden="true">
+                  <i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i
+                  ><i></i>
+                </span>
+                <strong>INSTITUTO<br />FEDERAL</strong>
+                <span>Goiás</span>
+              </div>
+            </article>
+          </div>
+        </div>
+
+        <button
+          class="flip-hint"
+          id="flip-card"
+          type="button"
+          aria-label="Virar a carteira estudantil"
+        >
+          <svg viewBox="0 0 28 34" aria-hidden="true">
+            <path
+              d="M10 18V5a3 3 0 0 1 6 0v9l2-2a3 3 0 0 1 4 0l4 4v10a5 5 0 0 1-5 5h-8a5 5 0 0 1-4-2L2 20a3 3 0 0 1 5-4z"
+            />
+          </svg>
+          <span>Toque para virar a carteira estudantil</span>
+        </button>
+
+        <div class="wide-tile code-tile">
+          <svg viewBox="0 0 48 48" aria-hidden="true">
+            <path
+              d="M5 5h14v14H5zM29 5h14v14H29zM5 29h14v14H5zM10 10h4v4h-4zm24 0h4v4h-4zm-24 24h4v4h-4zm15-18h4v4h-4zm0 8h4v4h-4zm0 8h4v4h-4zm7-8h4v4h-4zm7 0h4v4h-4zm-7 7h4v4h-4zm7 7h4v4h-4z"
+            />
+          </svg>
+          <span>Código da Matrícula</span>
+        </div>
+      </section>
+    </main>
+    <script src="script.js"></script>
+  </body>
+</html>
