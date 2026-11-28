@@ -40,25 +40,25 @@
         <section class="summary-card" aria-label="Resumo do estudante">
           <div class="summary-item">
             <span class="summary-label">Nome</span>
-            <span>Sarah Peixoto Montalvão</span>
+            <span id="dashboard-student-name">Sarah Peixoto Montalvão</span>
           </div>
           <div class="summary-item">
             <span class="summary-label"
               >Matrícula <span class="copy-icon" aria-hidden="true"></span
             ></span>
-            <span>2023201128005</span>
+            <span id="dashboard-student-enrollment">2023201128005</span>
           </div>
           <div class="summary-item">
             <span class="summary-label">Situação</span>
-            <span>Concluinte</span>
+            <span id="dashboard-student-status">Concluinte</span>
           </div>
           <div class="summary-item">
             <span class="summary-label">Ingresso</span>
-            <span>2023/2</span>
+            <span id="dashboard-student-entry">2023/2</span>
           </div>
         </section>
 
-        <h1 class="greeting">Boa noite, Sarah!</h1>
+        <h1 class="greeting" id="dashboard-greeting">Boa noite, Sarah!</h1>
 
         <section class="shortcut-grid" aria-label="Acessos rápidos">
           <div class="shortcut-tile">
@@ -137,16 +137,46 @@
             </svg>
             <span>Campus</span>
           </div>
-          <div class="nav-item">
+          <button
+            class="nav-item preferences-button"
+            id="open-user-picker"
+            type="button"
+            aria-haspopup="dialog"
+            aria-controls="user-picker"
+          >
             <svg viewBox="0 0 32 32" aria-hidden="true">
               <path
                 d="m13 2 6 0 1 4 4 2 4-2 3 5-3 3v5l3 3-3 5-4-2-4 2-1 4h-6l-1-4-4-2-4 2-3-5 3-3v-5l-3-3 3-5 4 2 4-2zm3 10a4 4 0 1 0 0 8 4 4 0 0 0 0-8"
               />
             </svg>
             <span>Preferências</span>
-          </div>
+          </button>
         </nav>
       </section>
+
+      <dialog class="user-picker" id="user-picker" aria-labelledby="user-picker-title">
+        <div class="user-picker-header">
+          <h2 id="user-picker-title">Escolher usuário</h2>
+          <button
+            class="user-picker-close"
+            id="close-user-picker"
+            type="button"
+            aria-label="Fechar seleção de usuário"
+          >
+            &times;
+          </button>
+        </div>
+        <div class="user-options">
+          <button class="user-option" type="button" data-user="sarah">
+            <span>Sarah Peixoto Montalvão</span>
+            <span class="user-option-selection" aria-hidden="true"></span>
+          </button>
+          <button class="user-option" type="button" data-user="ronaldo">
+            <span>Ronaldo Alves de Brito Pereira</span>
+            <span class="user-option-selection" aria-hidden="true"></span>
+          </button>
+        </div>
+      </dialog>
 
       <section
         class="screen wallet-screen"
@@ -179,8 +209,11 @@
                 class="student-photo"
                 src="assets/profile.png"
                 alt="Foto de Sarah Peixoto Montalvão"
+                id="card-student-photo"
               />
-              <p class="student-name">Sarah Peixoto Montalvão</p>
+              <p class="student-name" id="card-student-name">
+                Sarah Peixoto Montalvão
+              </p>
               <div class="front-detail course-detail">
                 <span>Curso</span>
                 <strong
@@ -189,7 +222,7 @@
               </div>
               <div class="front-detail enrollment-detail">
                 <span>Matrícula</span>
-                <strong>2023201128005</strong>
+                <strong id="card-student-enrollment">2023201128005</strong>
               </div>
               <div class="card-divider"></div>
               <div class="card-brand" aria-label="Instituto Federal Goiás">
@@ -213,10 +246,11 @@
                 <span>Modalidade</span><strong>Especialização</strong>
               </div>
               <div class="back-detail">
-                <span>Data de nascimento</span><strong>02/08/2001</strong>
+                <span>Data de nascimento</span>
+                <strong id="card-student-birth">02/08/2001</strong>
               </div>
               <div class="back-detail">
-                <span>Identidade</span><strong>065.185.531-46</strong>
+                <span>CPF</span><strong id="card-student-cpf">065.185.531-46</strong>
               </div>
               <div class="back-detail">
                 <span>Validade</span><strong>30/06/2027</strong>

@@ -277,9 +277,13 @@ button {
   align-items: center;
   justify-content: center;
   gap: 4px;
+  padding: 0;
+  border: 0;
+  background: transparent;
   color: #fff;
   font-size: 11px;
   letter-spacing: .2px;
+  cursor: pointer;
 }
 
 .nav-item svg {
@@ -290,6 +294,85 @@ button {
 
 .nav-item.selected {
   color: #155346;
+}
+
+.preferences-button:focus-visible,
+.user-picker button:focus-visible {
+  outline: 2px solid #fff;
+  outline-offset: 3px;
+}
+
+.user-picker {
+  width: min(420px, calc(100% - 32px));
+  max-width: 420px;
+  margin: auto;
+  padding: 22px;
+  border: 1px solid rgb(255 255 255 / 35%);
+  border-radius: 20px;
+  color: #fff;
+  background: linear-gradient(145deg, #28685e, #397d55);
+  box-shadow: 0 12px 36px rgb(0 0 0 / 28%);
+}
+
+.user-picker::backdrop {
+  background: rgb(7 34 29 / 68%);
+}
+
+.user-picker-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+}
+
+.user-picker-header h2 {
+  margin: 0;
+  font-size: 19px;
+  font-weight: 400;
+}
+
+.user-picker-close {
+  width: 36px;
+  height: 36px;
+  border: 0;
+  border-radius: 50%;
+  background: rgb(255 255 255 / 13%);
+  color: inherit;
+  font-size: 25px;
+  line-height: 1;
+  cursor: pointer;
+}
+
+.user-options {
+  display: grid;
+  gap: 11px;
+  margin-top: 20px;
+}
+
+.user-option {
+  min-height: 54px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  padding: 12px 14px;
+  border: 1px solid rgb(255 255 255 / 35%);
+  border-radius: 13px;
+  background: rgb(255 255 255 / 9%);
+  color: inherit;
+  font-size: 14px;
+  text-align: left;
+  cursor: pointer;
+}
+
+.user-option[aria-pressed="true"] {
+  border-color: #fff;
+  background: rgb(255 255 255 / 19%);
+}
+
+.user-option-selection {
+  flex: 0 0 auto;
+  font-size: 12px;
 }
 
 .wallet-screen {
