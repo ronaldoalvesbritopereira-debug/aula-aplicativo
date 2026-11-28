@@ -40,69 +40,12 @@ button {
   background: linear-gradient(160deg, #28685e 0%, #397d55 43%, #68a85b 100%);
 }
 
-.status-bar {
-  height: 66px;
-  display: flex;
-  align-items: flex-start;
-  justify-content: space-between;
-  padding: 16px 3.5% 0;
-  font-family: Arial, sans-serif;
-  font-size: 17px;
-  font-weight: 700;
-}
-
-.status-icons {
-  display: flex;
-  align-items: center;
-  gap: 5px;
-  height: 19px;
-}
-
-.status-icons svg {
-  width: 22px;
-  height: 18px;
-  fill: none;
-  stroke: currentColor;
-  stroke-width: 3;
-  stroke-linecap: round;
-  stroke-linejoin: round;
-}
-
-.status-icons svg:first-child path {
-  fill: currentColor;
-  stroke: none;
-}
-
-.battery {
-  position: relative;
-  min-width: 28px;
-  height: 16px;
-  padding: 1px 3px;
-  border-radius: 4px;
-  color: #28685e;
-  background: #fff;
-  font-size: 12px;
-  line-height: 14px;
-  text-align: center;
-}
-
-.battery::after {
-  position: absolute;
-  top: 5px;
-  right: -3px;
-  width: 2px;
-  height: 6px;
-  border-radius: 0 2px 2px 0;
-  background: #fff;
-  content: "";
-}
-
 .brand-header {
   min-height: 68px;
   display: flex;
   align-items: center;
   justify-content: space-between;
-  margin: 4px 1% 20px;
+  margin: 22px 1% 20px;
 }
 
 .ifg-logo {
@@ -364,7 +307,7 @@ button {
   display: grid;
   grid-template-columns: 42px 1fr 42px;
   align-items: center;
-  margin: 0 0 22px;
+  margin: 20px 0 22px;
 }
 
 .page-header h1 {
